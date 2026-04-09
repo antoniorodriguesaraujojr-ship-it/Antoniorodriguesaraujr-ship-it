@@ -23,5 +23,5 @@
 
 📩 **E-mail:** [antoniorodriguesaraujojr@gmail.com)  
 🔗 **LinkedIn:** [https://www.linkedin.com/in/antonio-17730421b/)  
-📸 **Instagram:** [@seu-usuario](https://www.instagram.com/seu-usuario)
+
 

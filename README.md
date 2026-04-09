@@ -19,9 +19,6 @@
 
 ---
 
-### 📫 Vamos nos conectar?
-
-📩 **E-mail:** [antoniorodriguesaraujojr@gmail.com)  
-🔗 **LinkedIn:** [https://www.linkedin.com/in/antonio-17730421b/)  
+ 
 
 

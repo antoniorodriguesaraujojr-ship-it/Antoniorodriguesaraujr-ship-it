@@ -1,7 +1,6 @@
 # Olá, eu sou o Júnior Araújo! 👋
 
 ### 🚀 Sobre mim
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
 - 👨‍💻 Desenvolvedor Full Stack apaixonado por tecnologia e inovação.
 - 🛠️ Especialista em **Segurança Eletrônica** e **Automação** com Arduino/ESP32.
 - 🌐 Atualmente focado em criar soluções Web modernas e sistemas inteligentes.
